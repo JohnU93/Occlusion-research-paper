@@ -56,3 +56,18 @@ The Pet experiment uses approximately 10% of each class in the official trainval
 ## Code organization
 
 `experiment.py` selects the appropriate script and forwards additional options. Each IRUO experiment has one module supporting both train and eval. The implementations live in `iruo/` and `pet/`. They can also be invoked directly. Dataset files, trained weights, and measured results are external to this repository.
+
+## Datasets
+
+The datasets used in this project are not included in this repository because of their size. They can be downloaded from the following sources:
+
+| Dataset | Source |
+|---|---|
+| **IRUO / OVIS** | [Google Drive – OVIS Dataset](https://drive.google.com/drive/folders/1eE4lLKCbv54E866XBVce_ebh3oXYq99b) |
+| **Oxford-IIIT Pet** | [University of Oxford – Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/) |
+
+The project source code and experiment results are available in this repository:
+
+[Occlusion-research-paper – GitHub](https://github.com/JohnU93/Occlusion-research-paper)
+
+**Note:** Dataset files must be downloaded separately before running the experiments. Refer to the individual experiment scripts for the expected dataset directory structure.
