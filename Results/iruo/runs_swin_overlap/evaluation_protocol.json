@@ -1,0 +1,11 @@
+{
+  "source_sha256": "93cedb8e1c7864a2a45b46acf124b4a2836bd0853a5f5c11b072068029ed2406",
+  "selected_epochs": {
+    "control": 2,
+    "overlap": 2
+  },
+  "selection": "Best clear validation top-1 for each model",
+  "diffuse": "Gray 127 periodic masks on natural_0; coverage 25/50/75%, cells 1/2/4/8/16 pixels",
+  "comparison": "Primary architectural comparison: overlap minus matched control, percentage points",
+  "note": "Single seed; descriptive differences do not establish statistical significance"
+}
