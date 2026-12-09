@@ -1,6 +1,0 @@
-torch
-torchvision
-timm
-numpy
-Pillow
-tqdm
